@@ -1,0 +1,28 @@
+&general
+  PREFIX = SiO2_quartz_tight
+  MODE = phonons
+  TMIN = 0; TMAX = 1200; DT = 10
+  FCSXML = ../SiO2_quartz_tight.xml
+  NONANALYTIC = 3
+  BORNINFO = BORNINFO
+  BORNSYM = 1
+  NKD = 2
+  KD = Si O
+  MASS = 28.0850 15.9990
+/
+
+&cell
+  1.8897261249936
+    2.4460534943223 -4.2366889301976 0.0000000000000
+    2.4460534943223 4.2366889301976 0.0000000000000
+    0.0000000000000 0.0000000000000 5.4052370642934
+/
+
+&cutoff
+  *-* None
+/
+
+&kpoint
+  2
+  9 9 8
+/

@@ -1,0 +1,31 @@
+&general
+  PREFIX = GeO2_P42mnm_lf_pbefc2_7netfc3
+  MODE = kappa
+  FCSFILE = ../../../../GeO2_P42mnm_lf_pbe/fit/scan_ols_c5.5_ffc2/GeO2_P42mnm_lf_pbe.xml
+  FC2FILE = ../../../../GeO2_P42mnm_lf_pbe/fit/joint_ols/GeO2_P42mnm_lf_pbe.xml
+  FC3FILE = fc3_7net_pbestructure.xml
+  NONANALYTIC = 3
+  BORNINFO = BORNINFO
+  BORNSYM = 1
+  PREC_EWALD = 1e-20
+  TMIN = 50; TMAX = 1000; DT = 50
+  KD = Ge O
+  MASS = 72.6300 15.9990
+/
+
+&cell
+  1.8897261249936
+    4.4862542460286 0.0000000000000 0.0000000000000
+    -0.0000000000000 4.4862542460286 0.0000000000000
+    0.0000000000000 0.0000000000000 2.9075295821818
+/
+
+&kpoint
+  2
+  14 14 21
+/
+
+&kappa
+  KAPPA_COHERENT = 2
+  ISOTOPE = 0
+/

@@ -1,0 +1,30 @@
+&general
+  PREFIX = TiO2_I41amd_lfk_orb
+  MODE = kappa
+  FCSFILE = ../../../../TiO2_I41amd_lfk_orb/fit/scan_ols_c5_r0-90_ffc2/TiO2_I41amd_lfk_orb.xml
+  FC2FILE = ../../../../TiO2_I41amd_lfk_orb/fit/joint_ols/TiO2_I41amd_lfk_orb.xml
+  NONANALYTIC = 0
+  BORNINFO = BORNINFO
+  BORNSYM = 1
+  PREC_EWALD = 1e-20
+  TMIN = 50; TMAX = 1000; DT = 50
+  KD = Ti O
+  MASS = 47.8670 15.9990
+/
+
+&cell
+  1.8897261249936
+    -1.9020571381019 1.9020571381019 4.8634332966061
+    1.9020571381019 -1.9020571381019 4.8634332966061
+    1.9020571381019 1.9020571381019 -4.8634332966061
+/
+
+&kpoint
+  2
+  17 17 17
+/
+
+&kappa
+  KAPPA_COHERENT = 1
+  ISOTOPE = 0
+/

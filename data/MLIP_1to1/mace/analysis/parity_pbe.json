@@ -1,0 +1,197 @@
+{
+ "GeO2_P42mnm_lf_pbex": {
+  "geometry": "identical to GeO2_P42mnm_lf (PBEsol equilibrium)",
+  "n": 35,
+  "ref_force_mlip_max_meV": 16.010763157696207,
+  "ref_pressure_mlip_kB": 69.1548693520375,
+  "harmonic 0.02 A": {
+   "n": 5,
+   "mlip_vs_pbe": {
+    "rms_ref_meV": 21.536293140566688,
+    "rms_err_meV": 2.023913730445034,
+    "rel_err": 0.09397688438000981,
+    "scale_fit": 0.9163357600273467
+   },
+   "pbe_vs_pbesol": {
+    "rms_ref_meV": 21.0316397626863,
+    "rms_err_meV": 0.5541564304262075,
+    "rel_err": 0.026348703034053254,
+    "scale_fit": 1.0239357130987068
+   },
+   "mlip_vs_pbesol": {
+    "rms_ref_meV": 21.0316397626863,
+    "rms_err_meV": 1.6446392337310036,
+    "rel_err": 0.0781983360445757,
+    "scale_fit": 0.9381281846474363
+   }
+  },
+  "random 0.04 A": {
+   "n": 30,
+   "mlip_vs_pbe": {
+    "rms_ref_meV": 598.075911100498,
+    "rms_err_meV": 52.33378992976174,
+    "rel_err": 0.08750359102988149,
+    "scale_fit": 0.9260034314501299
+   },
+   "pbe_vs_pbesol": {
+    "rms_ref_meV": 583.8246378147572,
+    "rms_err_meV": 15.683413271435656,
+    "rel_err": 0.026863226139510532,
+    "scale_fit": 1.0243473074048386
+   },
+   "mlip_vs_pbesol": {
+    "rms_ref_meV": 583.8246378147572,
+    "rms_err_meV": 42.72682363507156,
+    "rel_err": 0.0731843448659466,
+    "scale_fit": 0.9483945747075945
+   }
+  }
+ },
+ "GeO2_P42mnm_lf_pbe": {
+  "geometry": "PBE equilibrium (VASP/ISIF3_PBE/GeO2/P42mnm)",
+  "n": 35,
+  "ref_force_mlip_max_meV": 27.223662604406318,
+  "ref_pressure_mlip_kB": -5.376278988023934,
+  "harmonic 0.02 A": {
+   "n": 5,
+   "mlip_vs_pbe": {
+    "rms_ref_meV": 19.686731522748143,
+    "rms_err_meV": 2.0816067786929238,
+    "rel_err": 0.10573653510170615,
+    "scale_fit": 0.9051013127927555
+   }
+  },
+  "random 0.04 A": {
+   "n": 30,
+   "mlip_vs_pbe": {
+    "rms_ref_meV": 544.585538775808,
+    "rms_err_meV": 54.173001176613376,
+    "rel_err": 0.09947565133365584,
+    "scale_fit": 0.9143936053050418
+   }
+  }
+ },
+ "TiO2_I41amd_lfk_pbex": {
+  "geometry": "identical to TiO2_I41amd_lfk (PBEsol equilibrium)",
+  "n": 6,
+  "ref_force_mlip_max_meV": 62.303201733989276,
+  "ref_pressure_mlip_kB": 73.24873579922398,
+  "harmonic 0.02 A": {
+   "n": 6,
+   "mlip_vs_pbe": {
+    "rms_ref_meV": 16.293032660866604,
+    "rms_err_meV": 1.808733483530772,
+    "rel_err": 0.1110126961124356,
+    "scale_fit": 0.9164883437050964
+   },
+   "pbe_vs_pbesol": {
+    "rms_ref_meV": 15.889967525483033,
+    "rms_err_meV": 0.4820980302827102,
+    "rel_err": 0.030339774421159812,
+    "scale_fit": 1.025227480162448
+   },
+   "mlip_vs_pbesol": {
+    "rms_ref_meV": 15.889967525483033,
+    "rms_err_meV": 1.5223601676099654,
+    "rel_err": 0.09580637374925582,
+    "scale_fit": 0.9397746745438491
+   }
+  }
+ },
+ "TiO2_I41amd_lfk_pbe": {
+  "geometry": "PBE equilibrium (VASP/ISIF3_PBE/TiO2/I41amd)",
+  "n": 96,
+  "ref_force_mlip_max_meV": 36.607284671601086,
+  "ref_pressure_mlip_kB": 12.128795457808852,
+  "harmonic 0.02 A": {
+   "n": 6,
+   "mlip_vs_pbe": {
+    "rms_ref_meV": 14.912170797067597,
+    "rms_err_meV": 1.6462587639235748,
+    "rel_err": 0.11039698956823264,
+    "scale_fit": 0.9220578610186678
+   }
+  },
+  "random 0.04 A": {
+   "n": 90,
+   "mlip_vs_pbe": {
+    "rms_ref_meV": 615.0427259180518,
+    "rms_err_meV": 62.70517972745236,
+    "rel_err": 0.10195255887931139,
+    "scale_fit": 0.9404784667624894
+   }
+  }
+ },
+ "Ta2O5_C2c_lf_pbex": {
+  "geometry": "identical to Ta2O5_C2c_lf (PBEsol equilibrium)",
+  "n": 52,
+  "ref_force_mlip_max_meV": 217.25703229228708,
+  "ref_pressure_mlip_kB": 62.94851245897673,
+  "harmonic 0.02 A": {
+   "n": 22,
+   "mlip_vs_pbe": {
+    "rms_ref_meV": 21.02530631027946,
+    "rms_err_meV": 1.2986446328814132,
+    "rel_err": 0.06176578898384438,
+    "scale_fit": 0.9724790031155328
+   },
+   "pbe_vs_pbesol": {
+    "rms_ref_meV": 20.597567798158487,
+    "rms_err_meV": 0.48905211138764954,
+    "rel_err": 0.023743197069674073,
+    "scale_fit": 1.0207002104687042
+   },
+   "mlip_vs_pbesol": {
+    "rms_ref_meV": 20.597567798158487,
+    "rms_err_meV": 1.157990935530431,
+    "rel_err": 0.05621978997121983,
+    "scale_fit": 0.9927134086159699
+   }
+  },
+  "random 0.04 A": {
+   "n": 30,
+   "mlip_vs_pbe": {
+    "rms_ref_meV": 691.7424610249649,
+    "rms_err_meV": 40.60417628824859,
+    "rel_err": 0.05869840088764364,
+    "scale_fit": 0.9780326625102701
+   },
+   "pbe_vs_pbesol": {
+    "rms_ref_meV": 677.7737716639909,
+    "rms_err_meV": 15.913376377127069,
+    "rel_err": 0.023478890807560177,
+    "scale_fit": 1.0205464134547824
+   },
+   "mlip_vs_pbesol": {
+    "rms_ref_meV": 677.7737716639909,
+    "rms_err_meV": 37.258445013151515,
+    "rel_err": 0.05497180116852107,
+    "scale_fit": 0.998223439513826
+   }
+  }
+ },
+ "Ta2O5_C2c_lf_pbe": {
+  "geometry": "PBE equilibrium (VASP/ISIF3_PBE/Ta2O5/C2c)",
+  "n": 172,
+  "ref_force_mlip_max_meV": 96.47366679936242,
+  "ref_pressure_mlip_kB": 1.556057050216007,
+  "harmonic 0.02 A": {
+   "n": 22,
+   "mlip_vs_pbe": {
+    "rms_ref_meV": 19.758313705226623,
+    "rms_err_meV": 1.2387268756070884,
+    "rel_err": 0.06269395729248953,
+    "scale_fit": 0.9770979641121497
+   }
+  },
+  "random 0.04 A": {
+   "n": 150,
+   "mlip_vs_pbe": {
+    "rms_ref_meV": 648.1692304994616,
+    "rms_err_meV": 39.62137349181815,
+    "rel_err": 0.06112813078351004,
+    "scale_fit": 0.9805502693715825
+   }
+  }
+ }
+}

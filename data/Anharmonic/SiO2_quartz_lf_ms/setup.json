@@ -1,0 +1,45 @@
+{
+ "name": "SiO2_quartz_lf_ms",
+ "functional": "PBE+D3",
+ "supercell": [
+  3,
+  3,
+  3
+ ],
+ "cubic_cutoff": 6.0,
+ "nat": 243,
+ "kd": [
+  "Si",
+  "O"
+ ],
+ "n_harm": 17,
+ "n_cubic_free": 16974,
+ "n_random": 300,
+ "half_width": 6.392,
+ "rand_mag": 0.04,
+ "harm_mag": 0.02,
+ "extensions": [
+  [
+   59,
+   150,
+   20320023
+  ],
+  [
+   150,
+   300,
+   20411023,
+   0.06,
+   true
+  ]
+ ],
+ "copied_from": "data/Anharmonic/SiO2_quartz_lf",
+ "mattersim": {
+  "model": "MatterSim-v1.0.0-5M",
+  "d3": true,
+  "conventional_from": "data/MatterSim_1to1/eq/SiO2_quartz_conventional.vasp",
+  "max_frac_shift_vs_dft": [
+   0.001936828411130187,
+   0.0006456094703770621
+  ]
+ }
+}

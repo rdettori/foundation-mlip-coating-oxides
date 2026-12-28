@@ -1,0 +1,32 @@
+[
+ {
+  "cutoff": 5.0,
+  "method": "ols",
+  "n_random": 75,
+  "rand": "0:75",
+  "n_free_fc3": 5836,
+  "n_nonzero_fc3": 5836,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   3.306,
+   3.307,
+   6.766
+  ]
+ },
+ {
+  "cutoff": 6.0,
+  "method": "ols",
+  "n_random": 75,
+  "rand": "0:75",
+  "n_free_fc3": 15547,
+  "n_nonzero_fc3": 15547,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   1.836,
+   1.836,
+   3.377
+  ]
+ }
+]

@@ -1,0 +1,3 @@
+PBE run: data/Anharmonic/coherent/anatase_na0/TiO2_I41amd_lfk_pbe/ols_c5_r0-90_ffc2_q17x17x17_na0
+FC3 of orb: data/Anharmonic/TiO2_I41amd_lfk_orb/fit/scan_ols_c5_r0-90_ffc2/TiO2_I41amd_lfk_orb.xml
+max |d frac| 4.14e-05, max lattice change 3.01e-04

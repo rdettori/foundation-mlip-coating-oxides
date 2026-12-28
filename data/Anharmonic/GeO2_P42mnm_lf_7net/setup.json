@@ -1,0 +1,32 @@
+{
+ "name": "GeO2_P42mnm_lf_7net",
+ "functional": "PBEsol",
+ "supercell": [
+  3,
+  3,
+  4
+ ],
+ "cubic_cutoff": 5.5,
+ "nat": 216,
+ "kd": [
+  "Ge",
+  "O"
+ ],
+ "n_harm": 5,
+ "n_cubic_free": 4483,
+ "n_random": 30,
+ "half_width": 5.804,
+ "rand_mag": 0.04,
+ "harm_mag": 0.02,
+ "copied_from": "data/Anharmonic/GeO2_P42mnm_lf",
+ "mlip": {
+  "tag": "7net",
+  "model": "SevenNet-MF-ompa (mpa head)",
+  "d3": false,
+  "conventional_from": "data/MLIP_1to1/7net/eq/GeO2_P42mnm_conventional.vasp",
+  "max_frac_shift_vs_dft": [
+   0.001013436423718761,
+   0.00033781214123995706
+  ]
+ }
+}

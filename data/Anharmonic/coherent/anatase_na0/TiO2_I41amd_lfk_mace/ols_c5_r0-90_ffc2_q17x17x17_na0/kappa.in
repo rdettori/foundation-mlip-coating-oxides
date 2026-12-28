@@ -1,0 +1,30 @@
+&general
+  PREFIX = TiO2_I41amd_lfk_mace
+  MODE = kappa
+  FCSFILE = ../../../../TiO2_I41amd_lfk_mace/fit/scan_ols_c5_r0-90_ffc2/TiO2_I41amd_lfk_mace.xml
+  FC2FILE = ../../../../TiO2_I41amd_lfk_mace/fit/joint_ols/TiO2_I41amd_lfk_mace.xml
+  NONANALYTIC = 0
+  BORNINFO = BORNINFO
+  BORNSYM = 1
+  PREC_EWALD = 1e-20
+  TMIN = 50; TMAX = 1000; DT = 50
+  KD = Ti O
+  MASS = 47.8670 15.9990
+/
+
+&cell
+  1.8897261249936
+    -1.9115126325488 1.9115126325488 4.8477855228807
+    1.9115126325488 -1.9115126325488 4.8477855228807
+    1.9115126325488 1.9115126325488 -4.8477855228807
+/
+
+&kpoint
+  2
+  17 17 17
+/
+
+&kappa
+  KAPPA_COHERENT = 1
+  ISOTOPE = 0
+/

@@ -1,0 +1,98 @@
+[
+ {
+  "cutoff": 4.0,
+  "method": "ols",
+  "n_random": 150,
+  "rand": "0:150",
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf_orb/fit/joint_ols/Ta2O5_C2c_lf_orb.xml",
+  "n_free_fc3": 3212,
+  "n_nonzero_fc3": 3212,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   4.408,
+   4.115,
+   6.01
+  ]
+ },
+ {
+  "cutoff": 4.0,
+  "method": "enet",
+  "n_random": 150,
+  "rand": "0:150",
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf_orb/fit/joint_ols/Ta2O5_C2c_lf_orb.xml",
+  "n_free_fc3": 3212,
+  "n_nonzero_fc3": 3006,
+  "alpha": 8.20114e-08,
+  "cv_valid_err": 0.0167167,
+  "kappa300_diag": [
+   4.484,
+   4.208,
+   6.152
+  ]
+ },
+ {
+  "cutoff": 4.5,
+  "method": "ols",
+  "n_random": 150,
+  "rand": "0:150",
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf_orb/fit/joint_ols/Ta2O5_C2c_lf_orb.xml",
+  "n_free_fc3": 5093,
+  "n_nonzero_fc3": 5093,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   4.133,
+   3.805,
+   5.519
+  ]
+ },
+ {
+  "cutoff": 4.5,
+  "method": "enet",
+  "n_random": 150,
+  "rand": "0:150",
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf_orb/fit/joint_ols/Ta2O5_C2c_lf_orb.xml",
+  "n_free_fc3": 5093,
+  "n_nonzero_fc3": 4086,
+  "alpha": 1.63634e-07,
+  "cv_valid_err": 0.0147843,
+  "kappa300_diag": [
+   4.25,
+   3.927,
+   5.668
+  ]
+ },
+ {
+  "cutoff": 5.0,
+  "method": "ols",
+  "n_random": 150,
+  "rand": "0:150",
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf_orb/fit/joint_ols/Ta2O5_C2c_lf_orb.xml",
+  "n_free_fc3": 12707,
+  "n_nonzero_fc3": 12707,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   4.323,
+   3.806,
+   5.713
+  ]
+ },
+ {
+  "cutoff": 5.0,
+  "method": "enet",
+  "n_random": 150,
+  "rand": "0:150",
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf_orb/fit/joint_ols/Ta2O5_C2c_lf_orb.xml",
+  "n_free_fc3": 12707,
+  "n_nonzero_fc3": 9096,
+  "alpha": 1.63634e-07,
+  "cv_valid_err": 0.0133398,
+  "kappa300_diag": [
+   4.542,
+   4.079,
+   6.076
+  ]
+ }
+]

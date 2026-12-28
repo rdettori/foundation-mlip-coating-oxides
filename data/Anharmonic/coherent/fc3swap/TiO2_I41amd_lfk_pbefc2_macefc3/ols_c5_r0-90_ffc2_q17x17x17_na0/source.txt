@@ -1,0 +1,3 @@
+PBE run: data/Anharmonic/coherent/anatase_na0/TiO2_I41amd_lfk_pbe/ols_c5_r0-90_ffc2_q17x17x17_na0
+FC3 of mace: data/Anharmonic/TiO2_I41amd_lfk_mace/fit/scan_ols_c5_r0-90_ffc2/TiO2_I41amd_lfk_mace.xml
+max |d frac| 2.16e-05, max lattice change 4.67e-03

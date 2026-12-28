@@ -1,0 +1,7 @@
+# versions used to produce the article's figures and tables (Python 3.11.6)
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.8.4
+h5py==3.8.0
+ase==3.23.0
+pillow

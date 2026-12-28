@@ -1,0 +1,98 @@
+[
+ {
+  "cutoff": 4.0,
+  "method": "ols",
+  "n_random": 150,
+  "rand": "0:150",
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf_ms/fit/joint_ols/Ta2O5_C2c_lf_ms.xml",
+  "n_free_fc3": 3212,
+  "n_nonzero_fc3": 3212,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   4.451,
+   3.913,
+   6.344
+  ]
+ },
+ {
+  "cutoff": 4.0,
+  "method": "enet",
+  "n_random": 150,
+  "rand": "0:150",
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf_ms/fit/joint_ols/Ta2O5_C2c_lf_ms.xml",
+  "n_free_fc3": 3212,
+  "n_nonzero_fc3": 3001,
+  "alpha": 8.4748e-08,
+  "cv_valid_err": 0.0166002,
+  "kappa300_diag": [
+   4.52,
+   3.991,
+   6.518
+  ]
+ },
+ {
+  "cutoff": 4.5,
+  "method": "ols",
+  "n_random": 150,
+  "rand": "0:150",
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf_ms/fit/joint_ols/Ta2O5_C2c_lf_ms.xml",
+  "n_free_fc3": 5093,
+  "n_nonzero_fc3": 5093,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   4.125,
+   3.55,
+   5.69
+  ]
+ },
+ {
+  "cutoff": 4.5,
+  "method": "enet",
+  "n_random": 150,
+  "rand": "0:150",
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf_ms/fit/joint_ols/Ta2O5_C2c_lf_ms.xml",
+  "n_free_fc3": 5093,
+  "n_nonzero_fc3": 4559,
+  "alpha": 8.4748e-08,
+  "cv_valid_err": 0.0146749,
+  "kappa300_diag": [
+   4.195,
+   3.621,
+   5.751
+  ]
+ },
+ {
+  "cutoff": 5.0,
+  "method": "ols",
+  "n_random": 150,
+  "rand": "0:150",
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf_ms/fit/joint_ols/Ta2O5_C2c_lf_ms.xml",
+  "n_free_fc3": 12707,
+  "n_nonzero_fc3": 12707,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   4.284,
+   3.544,
+   5.971
+  ]
+ },
+ {
+  "cutoff": 5.0,
+  "method": "enet",
+  "n_random": 150,
+  "rand": "0:150",
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf_ms/fit/joint_ols/Ta2O5_C2c_lf_ms.xml",
+  "n_free_fc3": 12707,
+  "n_nonzero_fc3": 9155,
+  "alpha": 1.69094e-07,
+  "cv_valid_err": 0.013273,
+  "kappa300_diag": [
+   4.498,
+   3.796,
+   6.341
+  ]
+ }
+]

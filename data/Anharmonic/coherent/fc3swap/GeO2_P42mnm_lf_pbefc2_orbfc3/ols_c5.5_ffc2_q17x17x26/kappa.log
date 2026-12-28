@@ -1,0 +1,293 @@
+ +-----------------------------------------------------------------+
+ +                         Program ANPHON                          +
+ +                             Ver.  2.0.2                         +
+ +        Commit: 27f011b303a3c9e5ed7727b96ade33f41b764aa3         +
+ +-----------------------------------------------------------------+
+
+ Job started at Fri Dec 25 11:45:19 2026
+
+ The number of MPI processes: 24
+ The number of OpenMP threads: 1
+
+
+ Input variables:
+ -----------------------------------------------------------------
+ General:
+  PREFIX = GeO2_P42mnm_lf_pbefc2_orbfc3
+  MODE = KAPPA
+  FCSFILE = data/Anharmonic/GeO2_P42mnm_lf_pbe/fit/scan_ols_c5.5_ffc2/GeO2_P42mnm_lf_pbe.xml
+  FC2FILE = data/Anharmonic/GeO2_P42mnm_lf_pbe/fit/joint_ols/GeO2_P42mnm_lf_pbe.xml
+  FC3FILE = fc3_orb_pbestructure.xml
+  FILE_FORMAT = h5; VERBOSITY = 1
+
+  KD =    Ge    O
+  MASS =      72.63    15.999
+  TREVSYM = 1
+  TOLERANCE = 0.001; PRINTSYM = 0
+
+  NONANALYTIC = 3
+  BORNINFO = BORNINFO; NA_SIGMA = 0.1; BORNSYM = 1
+  PREC_EWALD = 1e-20
+
+  TMIN = 300; TMAX = 300; DT = 50
+  EMIN = 0; EMAX = 1000; DELTA_E = 10
+
+  ISMEAR = -1; EPSILON = 10
+
+  CLASSICAL = 0
+  BCONNECT = 0
+
+  RESTART = 0
+  TRISYM = 1
+
+
+ Kpoint:
+  KPMODE (1st entry for &kpoint) = 2
+
+
+ Kappa:
+  SOLVER = RTA
+
+  ISOTOPE = 0
+  LEN_BOUNDARY = 0
+  KAPPA_SPEC = 0; KAPPA_COHERENT = 2
+
+  INCLUDE_4PH = 0
+
+
+
+ -----------------------------------------------------------------
+
+                        MODE = RTA                           
+                                                             
+      Calculation of phonon line width (lifetime) and        
+      lattice thermal conductivity within the RTA            
+      (relaxation time approximation).                       
+      Harmonic and anharmonic force constants will be used.  
+
+ -----------------------------------------------------------------
+
+ ===================
+  Crystal Structure 
+ ===================
+
+ Lattice Vectors:
+
+ * Primitive cell  (from input file)
+
+    8.477792e+00   0.000000e+00   0.000000e+00 : a1
+   -0.000000e+00   8.477792e+00   0.000000e+00 : a2
+    0.000000e+00   0.000000e+00   5.494435e+00 : a3
+
+    7.411347e-01   0.000000e+00  -0.000000e+00 : b1
+    0.000000e+00   7.411347e-01   0.000000e+00 : b2
+    0.000000e+00  -0.000000e+00   1.143554e+00 : b3
+
+
+  Volume of the primitive cell : 3.949012e+02 (a.u.)^3
+
+  Number of atoms in the primitive cell: 6
+
+  Atomic positions in the primitive cell (fractional):
+   1:   5.000000e-01   5.000000e-01   5.000000e-01  Ge
+   2:   0.000000e+00   0.000000e+00   0.000000e+00  Ge
+   3:   6.929416e-01   6.929416e-01   0.000000e+00   O
+   4:   8.070583e-01   1.929416e-01   5.000000e-01   O
+   5:   3.070584e-01   3.070584e-01   0.000000e+00   O
+   6:   1.929416e-01   8.070583e-01   5.000000e-01   O
+
+  Mass of atomic species (u):
+  Ge:   72.630000
+   O:   15.999000
+
+
+ * Supercell for harmonic 
+
+       25.433376       0.000000       0.000000 : a1
+       -0.000000      25.433376       0.000000 : a2
+        0.000000       0.000000      21.977738 : a3
+
+  Transformation matrix:
+        3.000000        0.000000        0.000000
+        0.000000        3.000000        0.000000
+        0.000000        0.000000        4.000000
+
+  Number of atoms in the supercell     : 216
+
+
+ ==========
+  Symmetry 
+ ==========
+
+  Space group: P4_2/mnm (136)
+
+  Number of symmetry operations : 16
+
+ ==========
+  K points 
+ ==========
+
+  KPMODE = 2: Uniform grid
+  Gamma-centered uniform grid with the following mesh density: 
+  nk1:  17
+  nk2:  17
+  nk3:  26
+
+  Number of k points : 7514
+  Number of irreducible k points : 630
+
+  List of irreducible k points (reciprocal coordinate, weight) : 
+   (630 entries; set VERBOSITY = 2 to print them)
+
+
+ ==================
+  Dynamical matrix 
+ ==================
+
+  NONANALYTIC = 3 : Non-analytic part of the dynamical matrix will be included 
+                    by the Ewald method.
+
+
+ =================
+  Force Constants 
+ =================
+
+  Reading force constants from the following file(s):
+   Order 2 : data/Anharmonic/GeO2_P42mnm_lf_pbe/fit/joint_ols/GeO2_P42mnm_lf_pbe.xml (harmonic FC2)
+   Order 3 : fc3_orb_pbestructure.xml
+  ... done.
+
+  Number of non-zero IFCs for 2 order: 12338
+  Number of non-zero IFCs for 3 order: 401780
+
+  Maximum deviation from the translational invariance: 
+   Order 2 : 3.583254e-16
+   Order 3 : 2.934393e-16
+
+
+ ================
+  BZ integration 
+ ================
+
+  General settings for DOS and 3-phonon scattering rates:
+   ISMEAR = -1: Tetrahedron method
+
+  Number of distinct index groups of the anharmonic IFCs:
+   Order 3 : 5832
+
+  Dielectric constants and Born effective charges are read from BORNINFO.
+
+  Dielectric constant tensor in Cartesian coordinate : 
+   4.462158e+00  -0.000000e+00   0.000000e+00
+  -0.000000e+00   4.462158e+00   0.000000e+00
+   0.000000e+00   0.000000e+00   4.735621e+00
+
+  Born effective charge tensor in Cartesian coordinate
+  Atom    1( Ge) :
+       4.139427      -0.669318       0.000000
+      -0.669318       4.139427       0.000000
+       0.000000       0.000000       4.442393
+  Atom    2( Ge) :
+       4.139427       0.669318       0.000000
+       0.669318       4.139427       0.000000
+       0.000000       0.000000       4.442393
+  Atom    3(  O) :
+      -2.069714      -0.755052      -0.000000
+      -0.755052      -2.069714      -0.000000
+      -0.000000      -0.000000      -2.221196
+  Atom    4(  O) :
+      -2.069714       0.755052      -0.000000
+       0.755052      -2.069714      -0.000000
+      -0.000000      -0.000000      -2.221196
+  Atom    5(  O) :
+      -2.069714      -0.755052      -0.000000
+      -0.755052      -2.069714      -0.000000
+      -0.000000      -0.000000      -2.221196
+  Atom    6(  O) :
+      -2.069714       0.755052      -0.000000
+       0.755052      -2.069714      -0.000000
+      -0.000000      -0.000000      -2.221196
+
+  Preparing for the Ewald summation ...
+
+  Inverse dielectric tensor : 
+   2.241068e-01   0.000000e+00  -0.000000e+00
+   0.000000e+00   2.241068e-01  -0.000000e+00
+  -0.000000e+00  -0.000000e+00   2.111656e-01
+
+  Determinant of epsilon:    9.429024e+01
+
+  Parameters for the Ewald summation :
+  - Force constant
+    Lambda :    1.738692e-01
+    Lmax   :    3.903015e+01
+    Gmax   :    2.359801e+00
+    Maximum number of real-space cells :   4x  4x  4
+    Maximum number of reciprocal cells :   5x  5x  4
+
+  - Dynamical matrix
+    Lambda :    5.741034e-01
+    Lmax   :    1.182041e+01
+    Gmax   :    7.791893e+00
+    Maximum number of real-space cells :   3x  3x  5
+    Maximum number of reciprocal cells :   5x  5x  4
+
+ Calculating long-range (dipole-dipole) FCs in the supercell ... done.
+ 
+ -----------------------------------------------------------------
+
+
+ Diagonalizing dynamical matrices for all k points ... done!
+
+ WARNING: Imaginary frequency detected at the following branches:
+   0.000000e+00   0.000000e+00   0.000000e+00   1 : -0.027507 (cm^-1)
+   0.000000e+00   0.000000e+00   0.000000e+00   2 : -0.024837 (cm^-1)
+    2 imaginary branches out of 135252 total branches.
+
+ Phonon-phonon scattering rate and thermal conductivity involving these
+ imaginary branches will be treated as zero in the following calculations.
+ If imaginary branches are acoustic phonons at Gamma point (0, 0, 0), 
+ you can safely ignore this message.
+
+ Calculating group velocity matrix of phonons on uniform grid ... 
+ WARNING in add_nonanalytic_velocity_operator
+   Velocity at Gamma with NONANALYTIC != 0 is convention dependent; the nonanalytic
+   contribution is set to zero there.
+done!
+
+ Start computing 3-phonon (bubble) self-energies ... 
+ Total Number of phonon modes to be calculated : 11340
+ The tetrahedron weights are computed for up to 9 modes of a k point at once.
+ They are distributed to     24 MPI processes
+
+
+ Three-phonon matrix elements: factorized evaluation
+  Cartesian indices per cell (n)       : 18
+  Cubic force constant terms            : 401780
+  Unique (Rb - Rc) / Rc lattice vectors : 39 / 39
+  (a b c, Rb - Rc) terms (per K)        : 71556
+  (b c, Rb - Rc) terms (per triplet)    : 3978
+  Non-empty (b c) rows                  : 324 of 324
+ 3-phonon [████                                    ] 11% - ETA: 000:03:43
+ 3-phonon [████████                                ] 20% - ETA: 000:03:06
+ 3-phonon [████████████                            ] 30% - ETA: 000:02:57
+ 3-phonon [████████████████                        ] 41% - ETA: 000:02:35
+ 3-phonon [████████████████████                    ] 50% - ETA: 000:02:13
+ 3-phonon [████████████████████████                ] 60% - ETA: 000:01:49
+ 3-phonon [████████████████████████████            ] 71% - ETA: 000:01:18
+ 3-phonon [████████████████████████████████        ] 81% - ETA: 000:00:52
+ 3-phonon [████████████████████████████████████    ] 90% - ETA: 000:00:26
+ 3-phonon [████████████████████████████████████████] 100% - ETA: 000:00:00
+
+ done. 
+
+
+ -----------------------------------------------------------------
+
+ The following files are created: 
+  GeO2_P42mnm_lf_pbefc2_orbfc3.kl          : Lattice thermal conductivity
+  GeO2_P42mnm_lf_pbefc2_orbfc3.kl_coherent : Coherent (interband) part of kappa
+  GeO2_P42mnm_lf_pbefc2_orbfc3.kappa.h5    : Self-energies and thermal conductivity (restart file)
+
+ Job finished at Fri Dec 25 11:51:54 2026
+

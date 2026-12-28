@@ -1,0 +1,22 @@
+{
+ "name": "GeO2_P42mnm_lf",
+ "functional": "PBEsol",
+ "supercell": [
+  3,
+  3,
+  4
+ ],
+ "cubic_cutoff": 5.5,
+ "nat": 216,
+ "kd": [
+  "Ge",
+  "O"
+ ],
+ "n_harm": 5,
+ "n_cubic_free": 4483,
+ "n_random": 30,
+ "half_width": 5.773,
+ "rand_mag": 0.04,
+ "harm_mag": 0.02,
+ "copied_from": "data/Anharmonic/GeO2_P42mnm"
+}

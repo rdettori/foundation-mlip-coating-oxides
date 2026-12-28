@@ -1,0 +1,98 @@
+[
+ {
+  "cutoff": 4.0,
+  "method": "ols",
+  "n_random": 150,
+  "rand": null,
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf/fit/joint_ols/Ta2O5_C2c_lf.xml",
+  "n_free_fc3": 3527,
+  "n_nonzero_fc3": 3527,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   5.652,
+   4.992,
+   7.549
+  ]
+ },
+ {
+  "cutoff": 4.0,
+  "method": "enet",
+  "n_random": 150,
+  "rand": null,
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf/fit/joint_ols/Ta2O5_C2c_lf.xml",
+  "n_free_fc3": 3527,
+  "n_nonzero_fc3": 3245,
+  "alpha": 8.53183e-08,
+  "cv_valid_err": 0.0148358,
+  "kappa300_diag": [
+   5.73,
+   5.105,
+   7.722
+  ]
+ },
+ {
+  "cutoff": 4.5,
+  "method": "ols",
+  "n_random": 150,
+  "rand": null,
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf/fit/joint_ols/Ta2O5_C2c_lf.xml",
+  "n_free_fc3": 5318,
+  "n_nonzero_fc3": 5318,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   5.63,
+   4.841,
+   7.447
+  ]
+ },
+ {
+  "cutoff": 4.5,
+  "method": "enet",
+  "n_random": 150,
+  "rand": null,
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf/fit/joint_ols/Ta2O5_C2c_lf.xml",
+  "n_free_fc3": 5318,
+  "n_nonzero_fc3": 4748,
+  "alpha": 8.53183e-08,
+  "cv_valid_err": 0.0135559,
+  "kappa300_diag": [
+   5.747,
+   4.922,
+   7.53
+  ]
+ },
+ {
+  "cutoff": 5.0,
+  "method": "ols",
+  "n_random": 150,
+  "rand": null,
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf/fit/joint_ols/Ta2O5_C2c_lf.xml",
+  "n_free_fc3": 14453,
+  "n_nonzero_fc3": 14453,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   5.759,
+   4.819,
+   7.506
+  ]
+ },
+ {
+  "cutoff": 5.0,
+  "method": "enet",
+  "n_random": 150,
+  "rand": null,
+  "fc2_fixed": "data/Anharmonic/Ta2O5_C2c_lf/fit/joint_ols/Ta2O5_C2c_lf.xml",
+  "n_free_fc3": 14453,
+  "n_nonzero_fc3": 9869,
+  "alpha": 1.70232e-07,
+  "cv_valid_err": 0.0122375,
+  "kappa300_diag": [
+   6.232,
+   5.275,
+   8.111
+  ]
+ }
+]

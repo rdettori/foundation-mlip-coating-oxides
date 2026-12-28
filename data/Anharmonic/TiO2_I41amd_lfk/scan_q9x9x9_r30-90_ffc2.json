@@ -1,0 +1,98 @@
+[
+ {
+  "cutoff": 4.5,
+  "method": "ols",
+  "n_random": 60,
+  "rand": "30:90",
+  "fc2_fixed": "data/Anharmonic/TiO2_I41amd_lfk/fit/joint_ols/TiO2_I41amd_lfk.xml",
+  "n_free_fc3": 903,
+  "n_nonzero_fc3": 903,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   7.836,
+   7.836,
+   4.385
+  ]
+ },
+ {
+  "cutoff": 4.5,
+  "method": "enet",
+  "n_random": 60,
+  "rand": "30:90",
+  "fc2_fixed": "data/Anharmonic/TiO2_I41amd_lfk/fit/joint_ols/TiO2_I41amd_lfk.xml",
+  "n_free_fc3": 903,
+  "n_nonzero_fc3": 773,
+  "alpha": 6.602e-07,
+  "cv_valid_err": 0.0307589,
+  "kappa300_diag": [
+   8.105,
+   8.105,
+   4.602
+  ]
+ },
+ {
+  "cutoff": 5.0,
+  "method": "ols",
+  "n_random": 60,
+  "rand": "30:90",
+  "fc2_fixed": "data/Anharmonic/TiO2_I41amd_lfk/fit/joint_ols/TiO2_I41amd_lfk.xml",
+  "n_free_fc3": 1782,
+  "n_nonzero_fc3": 1782,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   7.748,
+   7.748,
+   4.439
+  ]
+ },
+ {
+  "cutoff": 5.0,
+  "method": "enet",
+  "n_random": 60,
+  "rand": "30:90",
+  "fc2_fixed": "data/Anharmonic/TiO2_I41amd_lfk/fit/joint_ols/TiO2_I41amd_lfk.xml",
+  "n_free_fc3": 1782,
+  "n_nonzero_fc3": 1355,
+  "alpha": 6.602e-07,
+  "cv_valid_err": 0.028911,
+  "kappa300_diag": [
+   8.067,
+   8.067,
+   4.754
+  ]
+ },
+ {
+  "cutoff": 5.5,
+  "method": "ols",
+  "n_random": 60,
+  "rand": "30:90",
+  "fc2_fixed": "data/Anharmonic/TiO2_I41amd_lfk/fit/joint_ols/TiO2_I41amd_lfk.xml",
+  "n_free_fc3": 3252,
+  "n_nonzero_fc3": 3252,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   7.329,
+   7.329,
+   3.599
+  ]
+ },
+ {
+  "cutoff": 5.5,
+  "method": "enet",
+  "n_random": 60,
+  "rand": "30:90",
+  "fc2_fixed": "data/Anharmonic/TiO2_I41amd_lfk/fit/joint_ols/TiO2_I41amd_lfk.xml",
+  "n_free_fc3": 3252,
+  "n_nonzero_fc3": 2171,
+  "alpha": 6.602e-07,
+  "cv_valid_err": 0.0278491,
+  "kappa300_diag": [
+   7.91,
+   7.91,
+   4.106
+  ]
+ }
+]

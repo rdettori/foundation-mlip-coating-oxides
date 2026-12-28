@@ -1,0 +1,39 @@
+{
+ "name": "Ta2O5_C2c_lf_7net",
+ "functional": "PBEsol",
+ "supercell": [
+  1,
+  3,
+  3
+ ],
+ "cubic_cutoff": 5.0,
+ "nat": 252,
+ "kd": [
+  "Ta",
+  "O"
+ ],
+ "n_harm": 22,
+ "n_cubic_free": 16556,
+ "n_random": 150,
+ "half_width": 6.319,
+ "rand_mag": 0.04,
+ "harm_mag": 0.02,
+ "extensions": [
+  [
+   55,
+   150,
+   20316023
+  ]
+ ],
+ "copied_from": "data/Anharmonic/Ta2O5_C2c_lf",
+ "mlip": {
+  "tag": "7net",
+  "model": "SevenNet-MF-ompa (mpa head)",
+  "d3": false,
+  "conventional_from": "data/MLIP_1to1/7net/eq/Ta2O5_C2c_conventional.vasp",
+  "max_frac_shift_vs_dft": [
+   0.0071524600930661375,
+   0.00238415336435549
+  ]
+ }
+}

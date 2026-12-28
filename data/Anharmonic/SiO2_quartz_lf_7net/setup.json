@@ -1,0 +1,46 @@
+{
+ "name": "SiO2_quartz_lf_7net",
+ "functional": "PBE+D3",
+ "supercell": [
+  3,
+  3,
+  3
+ ],
+ "cubic_cutoff": 6.0,
+ "nat": 243,
+ "kd": [
+  "Si",
+  "O"
+ ],
+ "n_harm": 17,
+ "n_cubic_free": 16974,
+ "n_random": 300,
+ "half_width": 6.398,
+ "rand_mag": 0.04,
+ "harm_mag": 0.02,
+ "extensions": [
+  [
+   59,
+   150,
+   20320023
+  ],
+  [
+   150,
+   300,
+   20411023,
+   0.06,
+   true
+  ]
+ ],
+ "copied_from": "data/Anharmonic/SiO2_quartz_lf",
+ "mlip": {
+  "tag": "7net",
+  "model": "SevenNet-MF-ompa (mpa head)",
+  "d3": true,
+  "conventional_from": "data/MLIP_1to1/7net/eq/SiO2_quartz_conventional.vasp",
+  "max_frac_shift_vs_dft": [
+   0.001533039297781702,
+   0.0005110130992608264
+  ]
+ }
+}

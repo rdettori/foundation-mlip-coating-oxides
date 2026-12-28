@@ -1,0 +1,36 @@
+{
+ "name": "SiO2_quartz_lf",
+ "functional": "PBE+D3",
+ "supercell": [
+  3,
+  3,
+  3
+ ],
+ "cubic_cutoff": 6.0,
+ "nat": 243,
+ "kd": [
+  "Si",
+  "O"
+ ],
+ "n_harm": 17,
+ "n_cubic_free": 16974,
+ "n_random": 300,
+ "half_width": 6.403,
+ "rand_mag": 0.04,
+ "harm_mag": 0.02,
+ "extensions": [
+  [
+   59,
+   150,
+   20320023
+  ],
+  [
+   150,
+   300,
+   20411023,
+   0.06,
+   true
+  ]
+ ],
+ "copied_from": "data/Anharmonic/SiO2_quartz"
+}

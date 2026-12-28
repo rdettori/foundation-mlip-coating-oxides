@@ -1,0 +1,217 @@
+ +-----------------------------------------------------------------+
+ +                         Program ANPHON                          +
+ +                             Ver.  2.0.2                         +
+ +        Commit: 27f011b303a3c9e5ed7727b96ade33f41b764aa3         +
+ +-----------------------------------------------------------------+
+
+ Job started at Fri Dec 25 11:12:02 2026
+
+ The number of MPI processes: 24
+ The number of OpenMP threads: 1
+
+
+ Input variables:
+ -----------------------------------------------------------------
+ General:
+  PREFIX = TiO2_I41amd_lfk_pbefc2_msfc3
+  MODE = KAPPA
+  FCSFILE = data/Anharmonic/TiO2_I41amd_lfk_pbe/fit/scan_ols_c5_r0-90_ffc2/TiO2_I41amd_lfk_pbe.xml
+  FC2FILE = data/Anharmonic/TiO2_I41amd_lfk_pbe/fit/joint_ols/TiO2_I41amd_lfk_pbe.xml
+  FC3FILE = fc3_ms_pbestructure.xml
+  FILE_FORMAT = h5; VERBOSITY = 1
+
+  KD =    Ti    O
+  MASS =     47.867    15.999
+  TREVSYM = 1
+  TOLERANCE = 0.001; PRINTSYM = 0
+
+  NONANALYTIC = 0
+
+  TMIN = 50; TMAX = 1000; DT = 50
+  EMIN = 0; EMAX = 1000; DELTA_E = 10
+
+  ISMEAR = -1; EPSILON = 10
+
+  CLASSICAL = 0
+  BCONNECT = 0
+
+  RESTART = 0
+  TRISYM = 1
+
+
+ Kpoint:
+  KPMODE (1st entry for &kpoint) = 2
+
+
+ Kappa:
+  SOLVER = RTA
+
+  ISOTOPE = 0
+  LEN_BOUNDARY = 0
+  KAPPA_SPEC = 0; KAPPA_COHERENT = 1
+
+  INCLUDE_4PH = 0
+
+
+
+ -----------------------------------------------------------------
+
+                        MODE = RTA                           
+                                                             
+      Calculation of phonon line width (lifetime) and        
+      lattice thermal conductivity within the RTA            
+      (relaxation time approximation).                       
+      Harmonic and anharmonic force constants will be used.  
+
+ -----------------------------------------------------------------
+
+ ===================
+  Crystal Structure 
+ ===================
+
+ Lattice Vectors:
+
+ * Primitive cell  (from input file)
+
+   -3.595449e+00   3.595449e+00   9.189640e+00 : a1
+    3.595449e+00  -3.595449e+00   9.189640e+00 : a2
+    3.595449e+00   3.595449e+00  -9.189640e+00 : a3
+
+    0.000000e+00   8.737693e-01   3.418624e-01 : b1
+    8.737693e-01   0.000000e+00   3.418624e-01 : b2
+    8.737693e-01   8.737693e-01   0.000000e+00 : b3
+
+
+  Volume of the primitive cell : 4.751871e+02 (a.u.)^3
+
+  Number of atoms in the primitive cell: 6
+
+  Atomic positions in the primitive cell (fractional):
+   1:   0.000000e+00   0.000000e+00   0.000000e+00  Ti
+   2:   7.500000e-01   2.500000e-01   5.000000e-01  Ti
+   3:   9.563706e-01   4.563706e-01   5.000000e-01   O
+   4:   2.063706e-01   2.063706e-01   0.000000e+00   O
+   5:   5.436294e-01   4.362944e-02   5.000000e-01   O
+   6:   7.936294e-01   7.936294e-01   1.999997e-08   O
+
+  Mass of atomic species (u):
+  Ti:   47.867000
+   O:   15.999000
+
+
+ * Supercell for harmonic 
+
+       21.572691       0.000000       0.000000 : a1
+       -0.000000      21.572691       0.000000 : a2
+        0.000000       0.000000      36.758561 : a3
+
+  Transformation matrix:
+        0.000000        3.000000        3.000000
+        3.000000        0.000000        3.000000
+        2.000000        2.000000        0.000000
+
+  Number of atoms in the supercell     : 216
+
+
+ ==========
+  Symmetry 
+ ==========
+
+  Space group: I4_1/amd (141)
+
+  Number of symmetry operations : 16
+
+ ==========
+  K points 
+ ==========
+
+  KPMODE = 2: Uniform grid
+  Gamma-centered uniform grid with the following mesh density: 
+  nk1:  17
+  nk2:  17
+  nk3:  17
+
+  Number of k points : 4913
+  Number of irreducible k points : 405
+
+  List of irreducible k points (reciprocal coordinate, weight) : 
+   (405 entries; set VERBOSITY = 2 to print them)
+
+
+ ==================
+  Dynamical matrix 
+ ==================
+
+  NONANALYTIC = 0 : No non-analytic correction. 
+
+
+ =================
+  Force Constants 
+ =================
+
+  Reading force constants from the following file(s):
+   Order 2 : data/Anharmonic/TiO2_I41amd_lfk_pbe/fit/joint_ols/TiO2_I41amd_lfk_pbe.xml (harmonic FC2)
+   Order 3 : fc3_ms_pbestructure.xml
+  ... done.
+
+  Number of non-zero IFCs for 2 order: 10830
+  Number of non-zero IFCs for 3 order: 158788
+
+  Maximum deviation from the translational invariance: 
+   Order 2 : 2.331035e-16
+   Order 3 : 3.577867e-16
+
+
+ ================
+  BZ integration 
+ ================
+
+  General settings for DOS and 3-phonon scattering rates:
+   ISMEAR = -1: Tetrahedron method
+
+  Number of distinct index groups of the anharmonic IFCs:
+   Order 3 : 5796
+
+ 
+ -----------------------------------------------------------------
+
+
+ Diagonalizing dynamical matrices for all k points ... done!
+ Calculating group velocity matrix of phonons on uniform grid ... done!
+
+ Start computing 3-phonon (bubble) self-energies ... 
+ Total Number of phonon modes to be calculated : 7290
+ The tetrahedron weights are computed for up to 18 modes of a k point at once.
+ They are distributed to     24 MPI processes
+
+
+ Three-phonon matrix elements: factorized evaluation
+  Cartesian indices per cell (n)       : 18
+  Cubic force constant terms            : 158788
+  Unique (Rb - Rc) / Rc lattice vectors : 39 / 39
+  (a b c, Rb - Rc) terms (per K)        : 44544
+  (b c, Rb - Rc) terms (per triplet)    : 2610
+  Non-empty (b c) rows                  : 324 of 324
+ 3-phonon [████                                    ] 11% - ETA: 000:04:23
+ 3-phonon [█████████                               ] 23% - ETA: 000:02:27
+ 3-phonon [██████████████                          ] 35% - ETA: 000:01:50
+ 3-phonon [████████████████                        ] 41% - ETA: 000:01:37
+ 3-phonon [█████████████████████                   ] 52% - ETA: 000:01:15
+ 3-phonon [█████████████████████████               ] 64% - ETA: 000:00:55
+ 3-phonon [████████████████████████████            ] 70% - ETA: 000:00:45
+ 3-phonon [████████████████████████████████        ] 82% - ETA: 000:00:26
+ 3-phonon [█████████████████████████████████████   ] 94% - ETA: 000:00:08
+ 3-phonon [████████████████████████████████████████] 100% - ETA: 000:00:00
+
+ done. 
+
+
+ -----------------------------------------------------------------
+
+ The following files are created: 
+  TiO2_I41amd_lfk_pbefc2_msfc3.kl          : Lattice thermal conductivity
+  TiO2_I41amd_lfk_pbefc2_msfc3.kl_coherent : Coherent (interband) part of kappa
+  TiO2_I41amd_lfk_pbefc2_msfc3.kappa.h5    : Self-energies and thermal conductivity (restart file)
+
+ Job finished at Fri Dec 25 11:15:25 2026
+

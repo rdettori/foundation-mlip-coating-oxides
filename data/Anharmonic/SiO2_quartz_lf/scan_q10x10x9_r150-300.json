@@ -1,0 +1,66 @@
+[
+ {
+  "cutoff": 5.0,
+  "method": "ols",
+  "n_random": 150,
+  "rand": "150:300",
+  "fc2_fixed": null,
+  "n_free_fc3": 5836,
+  "n_nonzero_fc3": 5836,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   5.049,
+   5.05,
+   11.912
+  ]
+ },
+ {
+  "cutoff": 5.0,
+  "method": "enet",
+  "n_random": 150,
+  "rand": "150:300",
+  "fc2_fixed": null,
+  "n_free_fc3": 5836,
+  "n_nonzero_fc3": 4303,
+  "alpha": 1.02504e-07,
+  "cv_valid_err": 0.0178944,
+  "kappa300_diag": [
+   5.515,
+   5.516,
+   12.996
+  ]
+ },
+ {
+  "cutoff": 6.0,
+  "method": "ols",
+  "n_random": 150,
+  "rand": "150:300",
+  "fc2_fixed": null,
+  "n_free_fc3": 15547,
+  "n_nonzero_fc3": 15547,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   4.488,
+   4.488,
+   10.319
+  ]
+ },
+ {
+  "cutoff": 6.0,
+  "method": "enet",
+  "n_random": 150,
+  "rand": "150:300",
+  "fc2_fixed": null,
+  "n_free_fc3": 15547,
+  "n_nonzero_fc3": 6375,
+  "alpha": 2.04522e-07,
+  "cv_valid_err": 0.0178809,
+  "kappa300_diag": [
+   4.93,
+   4.931,
+   11.879
+  ]
+ }
+]

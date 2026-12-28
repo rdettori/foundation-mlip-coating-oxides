@@ -1,0 +1,3 @@
+PBE run: data/Anharmonic/coherent/v2_kc2T/GeO2_P42mnm_lf_pbe/ols_c5.5_ffc2_q14x14x21
+FC3 of mace: data/Anharmonic/GeO2_P42mnm_lf_mace/fit/scan_ols_c5.5_ffc2/GeO2_P42mnm_lf_mace.xml
+max |d frac| 4.66e-05, max lattice change 1.45e-03

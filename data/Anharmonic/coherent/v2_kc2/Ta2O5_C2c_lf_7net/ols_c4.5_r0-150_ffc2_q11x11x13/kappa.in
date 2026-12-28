@@ -1,0 +1,30 @@
+&general
+  PREFIX = Ta2O5_C2c_lf_7net
+  MODE = kappa
+  FCSFILE = ../../../../Ta2O5_C2c_lf_7net/fit/scan_ols_c4.5_r0-150_ffc2/Ta2O5_C2c_lf_7net.xml
+  FC2FILE = ../../../../Ta2O5_C2c_lf_7net/fit/joint_ols/Ta2O5_C2c_lf_7net.xml
+  NONANALYTIC = 3
+  BORNINFO = BORNINFO
+  BORNSYM = 1
+  PREC_EWALD = 1e-20
+  TMIN = 300; TMAX = 300; DT = 50
+  KD = Ta O
+  MASS = 180.9479 15.9990
+/
+
+&cell
+  1.8897261249936
+    -2.4686443869326 6.4865415172624 -0.0268222790475
+    2.4686443869326 6.4865415172624 -0.0268222790475
+    0.0000000000000 -1.2847962023408 -5.4328002125578
+/
+
+&kpoint
+  2
+  11 11 13
+/
+
+&kappa
+  KAPPA_COHERENT = 2
+  ISOTOPE = 0
+/

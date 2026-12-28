@@ -1,0 +1,27 @@
+Global Parameters
+ISTART =  0
+ISPIN  =  1
+ICHARG =  2
+LREAL  = .FALSE.
+ENCUT  =  800
+PREC   =  Accurate
+LWAVE  = .FALSE.
+LCHARG =  .TRUE.
+ADDGRID= .TRUE.
+LASPH  = .TRUE.
+GGA    =  PS
+
+Electronic Relaxation
+ISMEAR =  0
+SIGMA  =  0.05
+NELM   =  200
+EDIFF  =  1E-08
+
+Ionic Relaxation
+NSW    =  0
+IBRION = -1
+ISYM   =  0
+
+Parallelization
+NCORE  =  4
+KPAR   =  1

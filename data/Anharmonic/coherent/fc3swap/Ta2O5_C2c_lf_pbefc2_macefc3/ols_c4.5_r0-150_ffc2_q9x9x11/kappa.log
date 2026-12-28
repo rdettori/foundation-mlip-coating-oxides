@@ -1,0 +1,432 @@
+ +-----------------------------------------------------------------+
+ +                         Program ANPHON                          +
+ +                             Ver.  2.0.2                         +
+ +        Commit: 27f011b303a3c9e5ed7727b96ade33f41b764aa3         +
+ +-----------------------------------------------------------------+
+
+ Job started at Fri Dec 25 10:48:57 2026
+
+ The number of MPI processes: 24
+ The number of OpenMP threads: 1
+
+
+ Input variables:
+ -----------------------------------------------------------------
+ General:
+  PREFIX = Ta2O5_C2c_lf_pbefc2_macefc3
+  MODE = KAPPA
+  FCSFILE = data/Anharmonic/Ta2O5_C2c_lf_pbe/fit/scan_ols_c4.5_r0-150_ffc2/Ta2O5_C2c_lf_pbe.xml
+  FC2FILE = data/Anharmonic/Ta2O5_C2c_lf_pbe/fit/joint_ols/Ta2O5_C2c_lf_pbe.xml
+  FC3FILE = fc3_mace_pbestructure.xml
+  FILE_FORMAT = h5; VERBOSITY = 1
+
+  KD =    Ta    O
+  MASS =    180.948    15.999
+  TREVSYM = 1
+  TOLERANCE = 0.001; PRINTSYM = 0
+
+  NONANALYTIC = 3
+  BORNINFO = BORNINFO; NA_SIGMA = 0.1; BORNSYM = 1
+  PREC_EWALD = 1e-20
+
+  TMIN = 50; TMAX = 1000; DT = 50
+  EMIN = 0; EMAX = 1000; DELTA_E = 10
+
+  ISMEAR = -1; EPSILON = 10
+
+  CLASSICAL = 0
+  BCONNECT = 0
+
+  RESTART = 0
+  TRISYM = 1
+
+
+ Kpoint:
+  KPMODE (1st entry for &kpoint) = 2
+
+
+ Kappa:
+  SOLVER = RTA
+
+  ISOTOPE = 0
+  LEN_BOUNDARY = 0
+  KAPPA_SPEC = 0; KAPPA_COHERENT = 1
+
+  INCLUDE_4PH = 0
+
+
+
+ -----------------------------------------------------------------
+
+                        MODE = RTA                           
+                                                             
+      Calculation of phonon line width (lifetime) and        
+      lattice thermal conductivity within the RTA            
+      (relaxation time approximation).                       
+      Harmonic and anharmonic force constants will be used.  
+
+ -----------------------------------------------------------------
+
+ ===================
+  Crystal Structure 
+ ===================
+
+ Lattice Vectors:
+
+ * Primitive cell  (from input file)
+
+   -4.656885e+00   1.222946e+01   0.000000e+00 : a1
+    4.656885e+00   1.222946e+01   0.000000e+00 : a2
+    0.000000e+00  -2.396484e+00  -1.029782e+01 : a3
+
+   -6.746124e-01   2.568872e-01  -5.978216e-02 : b1
+    6.746124e-01   2.568872e-01  -5.978216e-02 : b2
+    0.000000e+00   0.000000e+00  -6.101470e-01 : b3
+
+
+  Volume of the primitive cell : 1.172947e+03 (a.u.)^3
+
+  Number of atoms in the primitive cell: 14
+
+  Atomic positions in the primitive cell (fractional):
+   1:   1.054535e-01   6.123892e-01   2.301784e-01  Ta
+   2:   3.876108e-01   8.945465e-01   2.698216e-01  Ta
+   3:   8.945465e-01   3.876109e-01   7.698215e-01  Ta
+   4:   6.123892e-01   1.054535e-01   7.301785e-01  Ta
+   5:   1.361534e-01   2.730786e-01   1.276464e-01   O
+   6:   7.269214e-01   8.638466e-01   3.723536e-01   O
+   7:   8.638466e-01   7.269214e-01   8.723536e-01   O
+   8:   2.730786e-01   1.361534e-01   6.276464e-01   O
+   9:   8.905606e-01   1.094394e-01   7.500000e-01   O
+  10:   1.094393e-01   8.905607e-01   2.500000e-01   O
+  11:   5.616900e-01   6.622601e-01   9.837720e-01   O
+  12:   3.377399e-01   4.383100e-01   5.162280e-01   O
+  13:   4.383100e-01   3.377399e-01   1.622802e-02   O
+  14:   6.622601e-01   5.616901e-01   4.837720e-01   O
+
+  Mass of atomic species (u):
+  Ta:  180.947900
+   O:   15.999000
+
+
+ * Supercell for harmonic 
+
+        0.000000      24.458927       0.000000 : a1
+       27.941312       0.000000       0.000000 : a2
+        0.000000      -7.189451     -30.893466 : a3
+
+  Transformation matrix:
+        1.000000        1.000000        0.000000
+       -3.000000        3.000000        0.000000
+        0.000000        0.000000        3.000000
+
+  Number of atoms in the supercell     : 252
+
+
+ ==========
+  Symmetry 
+ ==========
+
+  Space group: C2/c ( 15)
+
+  Number of symmetry operations : 4
+
+ ==========
+  K points 
+ ==========
+
+  KPMODE = 2: Uniform grid
+  Gamma-centered uniform grid with the following mesh density: 
+  nk1:   9
+  nk2:   9
+  nk3:  11
+
+  Number of k points : 891
+  Number of irreducible k points : 250
+
+  List of irreducible k points (reciprocal coordinate, weight) : 
+   (250 entries; set VERBOSITY = 2 to print them)
+
+
+ ==================
+  Dynamical matrix 
+ ==================
+
+  NONANALYTIC = 3 : Non-analytic part of the dynamical matrix will be included 
+                    by the Ewald method.
+
+
+ =================
+  Force Constants 
+ =================
+
+  Reading force constants from the following file(s):
+   Order 2 : data/Anharmonic/Ta2O5_C2c_lf_pbe/fit/joint_ols/Ta2O5_C2c_lf_pbe.xml (harmonic FC2)
+   Order 3 : fc3_mace_pbestructure.xml
+  ... done.
+
+  Number of non-zero IFCs for 2 order: 33530
+  Number of non-zero IFCs for 3 order: 142046
+
+  Maximum deviation from the translational invariance: 
+   Order 2 : 1.014163e-15
+   Order 3 : 1.350916e-15
+
+
+ ================
+  BZ integration 
+ ================
+
+  General settings for DOS and 3-phonon scattering rates:
+   ISMEAR = -1: Tetrahedron method
+
+  Number of distinct index groups of the anharmonic IFCs:
+   Order 3 : 70352
+
+  Dielectric constants and Born effective charges are read from BORNINFO.
+
+  Dielectric constant tensor in Cartesian coordinate : 
+   5.402973e+00   0.000000e+00   0.000000e+00
+   0.000000e+00   5.754174e+00   5.166151e-01
+   0.000000e+00   5.166154e-01   5.678670e+00
+
+  Born effective charge tensor in Cartesian coordinate
+  Atom    1( Ta) :
+       6.968991      -0.752338       0.390102
+       0.327533       7.389610       0.749469
+      -0.867173       0.794820       7.269294
+  Atom    2( Ta) :
+       6.968991       0.752338      -0.390102
+      -0.327533       7.389610       0.749469
+       0.867173       0.794820       7.269294
+  Atom    3( Ta) :
+       6.968991      -0.752338       0.390102
+       0.327533       7.389610       0.749469
+      -0.867173       0.794820       7.269294
+  Atom    4( Ta) :
+       6.968991       0.752338      -0.390102
+      -0.327533       7.389610       0.749469
+       0.867173       0.794820       7.269294
+  Atom    5(  O) :
+      -3.349690      -1.203175      -1.480928
+      -1.520888      -2.979487      -0.007422
+      -1.038460      -0.276770      -2.747462
+  Atom    6(  O) :
+      -3.349690       1.203175       1.480928
+       1.520888      -2.979487      -0.007422
+       1.038460      -0.276770      -2.747462
+  Atom    7(  O) :
+      -3.349690      -1.203175      -1.480928
+      -1.520888      -2.979487      -0.007422
+      -1.038460      -0.276770      -2.747462
+  Atom    8(  O) :
+      -3.349690       1.203175       1.480928
+       1.520888      -2.979487      -0.007422
+       1.038460      -0.276770      -2.747462
+  Atom    9(  O) :
+      -1.362828       0.000000      -0.000000
+       0.000000      -6.207298       0.207936
+       0.000000       0.133867      -1.088814
+  Atom   10(  O) :
+      -1.362828       0.000000       0.000000
+      -0.000000      -6.207298       0.207936
+       0.000000       0.133867      -1.088814
+  Atom   11(  O) :
+      -2.937886       0.415383       2.013984
+       0.770138      -1.306474      -0.846015
+       2.495414      -0.584984      -3.977425
+  Atom   12(  O) :
+      -2.937886      -0.415383      -2.013984
+      -0.770138      -1.306474      -0.846015
+      -2.495414      -0.584984      -3.977425
+  Atom   13(  O) :
+      -2.937886       0.415383       2.013984
+       0.770138      -1.306474      -0.846015
+       2.495414      -0.584984      -3.977425
+  Atom   14(  O) :
+      -2.937886      -0.415383      -2.013984
+      -0.770138      -1.306474      -0.846015
+      -2.495414      -0.584984      -3.977425
+
+  Preparing for the Ewald summation ...
+
+  Inverse dielectric tensor : 
+   1.850833e-01   0.000000e+00   0.000000e+00
+   0.000000e+00   1.752180e-01  -1.594040e-02
+   0.000000e+00  -1.594041e-02   1.775477e-01
+
+  Determinant of epsilon:    1.751058e+02
+
+  Parameters for the Ewald summation :
+  - Force constant
+    Lambda :    1.689565e-01
+    Lmax   :    4.016501e+01
+    Gmax   :    2.293126e+00
+    Maximum number of real-space cells :   5x  4x  4
+    Maximum number of reciprocal cells :   5x  5x  5
+
+  - Dynamical matrix
+    Lambda :    4.340653e-01
+    Lmax   :    1.563392e+01
+    Gmax   :    5.891256e+00
+    Maximum number of real-space cells :   7x  5x  4
+    Maximum number of reciprocal cells :   8x  6x  5
+
+ Calculating long-range (dipole-dipole) FCs in the supercell ... done.
+ 
+ -----------------------------------------------------------------
+
+
+ Diagonalizing dynamical matrices for all k points ... (9,1): (-1.447004e-08,1.364771e-18)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(10,0): (1.447004e-08,1.380182e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(18,2): (1.204370e-08,5.151230e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(20,0): (-1.204371e-08,2.920104e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(36,1): (1.003397e-08,3.558397e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(37,0): (-1.003397e-08,1.354796e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(37,2): (1.388979e-08,-4.065446e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(38,1): (-1.388979e-08,4.521985e-20)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+done!
+
+ WARNING: Imaginary frequency detected at the following branches:
+   0.000000e+00   0.000000e+00   0.000000e+00   1 : -0.029406 (cm^-1)
+   0.000000e+00   0.000000e+00   0.000000e+00   2 : -0.011390 (cm^-1)
+    2 imaginary branches out of 37422 total branches.
+
+ Phonon-phonon scattering rate and thermal conductivity involving these
+ imaginary branches will be treated as zero in the following calculations.
+ If imaginary branches are acoustic phonons at Gamma point (0, 0, 0), 
+ you can safely ignore this message.
+
+(9,1): (-1.447004e-08,1.364771e-18)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(10,0): (1.447004e-08,1.380182e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(18,2): (1.204370e-08,5.151230e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(20,0): (-1.204371e-08,2.920104e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(36,1): (1.003397e-08,3.558397e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(37,0): (-1.003397e-08,1.354796e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(37,2): (1.388979e-08,-4.065446e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(38,1): (-1.388979e-08,4.521985e-20)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(9,1): (-1.447004e-08,1.364771e-18)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(10,0): (1.447004e-08,1.380182e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(18,2): (1.204370e-08,5.151230e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(20,0): (-1.204371e-08,2.920104e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(36,1): (1.003397e-08,3.558397e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(37,0): (-1.003397e-08,1.354796e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(37,2): (1.388979e-08,-4.065446e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(38,1): (-1.388979e-08,4.521985e-20)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+ Calculating group velocity matrix of phonons on uniform grid ... 
+ WARNING in add_nonanalytic_velocity_operator
+   Velocity at Gamma with NONANALYTIC != 0 is convention dependent; the nonanalytic
+   contribution is set to zero there.
+done!
+
+ Start computing 3-phonon (bubble) self-energies ... 
+ Total Number of phonon modes to be calculated : 10500
+ The tetrahedron weights are computed for up to 21 modes of a k point at once.
+ They are distributed to     24 MPI processes
+
+
+ Three-phonon matrix elements: factorized evaluation
+  Cartesian indices per cell (n)       : 42
+  Cubic force constant terms            : 142046
+  Unique (Rb - Rc) / Rc lattice vectors : 17 / 17
+  (a b c, Rb - Rc) terms (per K)        : 116960
+  (b c, Rb - Rc) terms (per triplet)    : 3546
+  Non-empty (b c) rows                  : 1764 of 1764
+ 3-phonon [█████                                   ] 14% - ETA: 000:04:46
+ 3-phonon [█████████                               ] 23% - ETA: 000:03:30
+ 3-phonon [█████████████                           ] 33% - ETA: 000:02:53
+ 3-phonon [█████████████████                       ] 42% - ETA: 000:02:24
+ 3-phonon [████████████████████                    ] 52% - ETA: 000:01:57
+ 3-phonon [████████████████████████                ] 61% - ETA: 000:01:32
+ 3-phonon [████████████████████████████            ] 71% - ETA: 000:01:08
+ 3-phonon [████████████████████████████████        ] 80% - ETA: 000:00:44
+ 3-phonon [████████████████████████████████████    ] 90% - ETA: 000:00:22
+ 3-phonon [████████████████████████████████████████] 100% - ETA: 000:00:00
+
+ done. 
+
+
+ -----------------------------------------------------------------
+
+ The following files are created: 
+  Ta2O5_C2c_lf_pbefc2_macefc3.kl          : Lattice thermal conductivity
+  Ta2O5_C2c_lf_pbefc2_macefc3.kl_coherent : Coherent (interband) part of kappa
+  Ta2O5_C2c_lf_pbefc2_macefc3.kappa.h5    : Self-energies and thermal conductivity (restart file)
+
+ Job finished at Fri Dec 25 10:55:31 2026
+
+[etic01][[61655,1],0][btl_tcp.c:559:mca_btl_tcp_recv_blocking] recv(20) failed: Connection reset by peer (104)
+[etic01][[61655,1],0][btl_tcp.c:559:mca_btl_tcp_recv_blocking] recv(18) failed: Connection reset by peer (104)
+[etic01][[61655,1],0][btl_tcp.c:559:mca_btl_tcp_recv_blocking] recv(19) failed: Connection reset by peer (104)

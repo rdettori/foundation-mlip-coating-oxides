@@ -1,0 +1,3 @@
+PBE run: data/Anharmonic/coherent/v2/Ta2O5_C2c_lf_pbe/ols_c4.5_r0-150_ffc2_q9x9x11
+FC3 of 7net: data/Anharmonic/Ta2O5_C2c_lf_7net/fit/scan_ols_c4.5_r0-150_ffc2/Ta2O5_C2c_lf_7net.xml
+max |d frac| 6.51e-04, max lattice change 2.32e-03

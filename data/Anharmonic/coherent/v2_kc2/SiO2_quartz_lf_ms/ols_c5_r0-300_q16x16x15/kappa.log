@@ -1,0 +1,931 @@
+ +-----------------------------------------------------------------+
+ +                         Program ANPHON                          +
+ +                             Ver.  2.0.2                         +
+ +        Commit: 27f011b303a3c9e5ed7727b96ade33f41b764aa3         +
+ +-----------------------------------------------------------------+
+
+ Job started at Wed Dec  2 15:27:30 2026
+
+ The number of MPI processes: 12
+ The number of OpenMP threads: 1
+
+
+ Input variables:
+ -----------------------------------------------------------------
+ General:
+  PREFIX = SiO2_quartz_lf_ms
+  MODE = KAPPA
+  FCSFILE = data/Anharmonic/SiO2_quartz_lf_ms/fit/scan_ols_c5_r0-300/SiO2_quartz_lf_ms.xml
+  FC2FILE = data/MatterSim_1to1/phonons/sc443/SiO2_quartz.xml
+  FILE_FORMAT = h5; VERBOSITY = 1
+
+  KD =    Si    O
+  MASS =     28.085    15.999
+  TREVSYM = 1
+  TOLERANCE = 0.001; PRINTSYM = 0
+
+  NONANALYTIC = 3
+  BORNINFO = BORNINFO; NA_SIGMA = 0.1; BORNSYM = 1
+  PREC_EWALD = 1e-20
+
+  TMIN = 300; TMAX = 300; DT = 50
+  EMIN = 0; EMAX = 1000; DELTA_E = 10
+
+  ISMEAR = -1; EPSILON = 10
+
+  CLASSICAL = 0
+  BCONNECT = 0
+
+  RESTART = 0
+  TRISYM = 1
+
+
+ Kpoint:
+  KPMODE (1st entry for &kpoint) = 2
+
+
+ Kappa:
+  SOLVER = RTA
+
+  ISOTOPE = 0
+  LEN_BOUNDARY = 0
+  KAPPA_SPEC = 0; KAPPA_COHERENT = 2
+
+  INCLUDE_4PH = 0
+
+
+
+ -----------------------------------------------------------------
+
+                        MODE = RTA                           
+                                                             
+      Calculation of phonon line width (lifetime) and        
+      lattice thermal conductivity within the RTA            
+      (relaxation time approximation).                       
+      Harmonic and anharmonic force constants will be used.  
+
+ -----------------------------------------------------------------
+
+ ===================
+  Crystal Structure 
+ ===================
+
+ Lattice Vectors:
+
+ * Primitive cell  (from input file)
+
+    4.649163e+00  -8.052587e+00   0.000000e+00 : a1
+    4.649163e+00   8.052587e+00   0.000000e+00 : a2
+    0.000000e+00   0.000000e+00   1.024658e+01 : a3
+
+    6.757329e-01  -3.901346e-01   0.000000e+00 : b1
+    6.757329e-01   3.901346e-01  -0.000000e+00 : b2
+   -0.000000e+00   0.000000e+00   6.131984e-01 : b3
+
+
+  Volume of the primitive cell : 7.672184e+02 (a.u.)^3
+
+  Number of atoms in the primitive cell: 9
+
+  Atomic positions in the primitive cell (fractional):
+   1:   5.336327e-01   5.336327e-01   0.000000e+00  Si
+   2:   5.695485e-15   4.663671e-01   6.666668e-01  Si
+   3:   4.663671e-01   5.695485e-15   3.333334e-01  Si
+   4:   2.730450e-01   4.102709e-01   7.805578e-01   O
+   5:   5.897289e-01   8.627739e-01   1.138909e-01   O
+   6:   1.372259e-01   7.269548e-01   4.472244e-01   O
+   7:   4.102709e-01   2.730450e-01   2.194425e-01   O
+   8:   7.269548e-01   1.372259e-01   5.527759e-01   O
+   9:   8.627739e-01   5.897289e-01   8.861093e-01   O
+
+  Mass of atomic species (u):
+  Si:   28.085000
+   O:   15.999000
+
+
+ * Supercell for harmonic 
+
+       18.596649     -32.210342       0.000000 : a1
+       18.596649      32.210342       0.000000 : a2
+        0.000000       0.000000      30.739740 : a3
+
+  Transformation matrix:
+        3.999999        0.000000        0.000000
+        0.000000        3.999999        0.000000
+        0.000000        0.000000        3.000001
+
+  Number of atoms in the supercell     : 432
+
+
+ ==========
+  Symmetry 
+ ==========
+
+  Space group: P3_121 (152)
+
+  Number of symmetry operations : 6
+
+ ==========
+  K points 
+ ==========
+
+  KPMODE = 2: Uniform grid
+  Gamma-centered uniform grid with the following mesh density: 
+  nk1:  16
+  nk2:  16
+  nk3:  15
+
+  Number of k points : 3840
+  Number of irreducible k points : 387
+
+  List of irreducible k points (reciprocal coordinate, weight) : 
+   (387 entries; set VERBOSITY = 2 to print them)
+
+
+ ==================
+  Dynamical matrix 
+ ==================
+
+  NONANALYTIC = 3 : Non-analytic part of the dynamical matrix will be included 
+                    by the Ewald method.
+
+
+ =================
+  Force Constants 
+ =================
+
+  Reading force constants from the following file(s):
+   Order 2 : data/MatterSim_1to1/phonons/sc443/SiO2_quartz.xml (harmonic FC2)
+   Order 3 : data/Anharmonic/SiO2_quartz_lf_ms/fit/scan_ols_c5_r0-300/SiO2_quartz_lf_ms.xml
+  ... done.
+
+  Number of non-zero IFCs for 2 order: 36673
+  Number of non-zero IFCs for 3 order: 231275
+
+  Maximum deviation from the translational invariance: 
+   Order 2 : 1.212138e-15
+   Order 3 : 1.175355e-09
+
+
+ ================
+  BZ integration 
+ ================
+
+  General settings for DOS and 3-phonon scattering rates:
+   ISMEAR = -1: Tetrahedron method
+
+  Number of distinct index groups of the anharmonic IFCs:
+   Order 3 : 19683
+
+  Dielectric constants and Born effective charges are read from BORNINFO.
+
+  Dielectric constant tensor in Cartesian coordinate : 
+   2.475392e+00   0.000000e+00  -0.000000e+00
+   0.000000e+00   2.475392e+00   0.000000e+00
+   0.000000e+00   0.000000e+00   2.508440e+00
+
+  Born effective charge tensor in Cartesian coordinate
+  Atom    1( Si) :
+       2.980846       0.000000      -0.000000
+       0.000000       3.632692      -0.326478
+       0.000000       0.281737       3.430382
+  Atom    2( Si) :
+       3.469730      -0.282258      -0.282738
+      -0.282258       3.143807       0.163239
+       0.243992      -0.140869       3.430382
+  Atom    3( Si) :
+       3.469730       0.282258       0.282738
+       0.282258       3.143807       0.163239
+      -0.243992      -0.140869       3.430382
+  Atom    4(  O) :
+      -1.410203       0.510580      -0.441320
+       0.566974      -1.896566       0.634981
+      -0.509797       0.598246      -1.715191
+  Atom    5(  O) :
+      -1.308380      -0.508186      -0.329249
+      -0.451793      -1.998388      -0.699685
+      -0.263198      -0.740621      -1.715191
+  Atom    6(  O) :
+      -2.241570      -0.086984       0.770570
+      -0.030591      -1.065199       0.064704
+       0.772995       0.142374      -1.715191
+  Atom    7(  O) :
+      -1.410203      -0.510580       0.441320
+      -0.566974      -1.896566       0.634981
+       0.509797       0.598246      -1.715191
+  Atom    8(  O) :
+      -2.241570       0.086984      -0.770570
+       0.030591      -1.065199       0.064704
+      -0.772995       0.142374      -1.715191
+  Atom    9(  O) :
+      -1.308380       0.508186       0.329249
+       0.451793      -1.998388      -0.699685
+       0.263198      -0.740621      -1.715191
+
+  Preparing for the Ewald summation ...
+
+  Inverse dielectric tensor : 
+   4.039764e-01   0.000000e+00   0.000000e+00
+   0.000000e+00   4.039764e-01   0.000000e+00
+   0.000000e+00   0.000000e+00   3.986542e-01
+
+  Determinant of epsilon:    1.537063e+01
+
+  Parameters for the Ewald summation :
+  - Force constant
+    Lambda :    9.357009e-02
+    Lmax   :    7.252468e+01
+    Gmax   :    1.269959e+00
+    Maximum number of real-space cells :   5x  4x  4
+    Maximum number of reciprocal cells :   7x  5x  4
+
+  - Dynamical matrix
+    Lambda :    3.400562e-01
+    Lmax   :    1.995594e+01
+    Gmax   :    4.615339e+00
+    Maximum number of real-space cells :   6x  4x  4
+    Maximum number of reciprocal cells :   6x  5x  5
+
+ Calculating long-range (dipole-dipole) FCs in the supercell ... done.
+ 
+ -----------------------------------------------------------------
+
+
+ Diagonalizing dynamical matrices for all k points ... (0,1): (-1.233041e-07,7.088736e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(0,2): (-7.015223e-08,3.630720e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(1,0): (1.233041e-07,2.312223e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(1,2): (2.144956e-07,9.362946e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(2,0): (7.015223e-08,5.635772e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(2,1): (-2.144956e-07,1.192438e-18)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(3,1): (3.504271e-08,7.795255e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(3,2): (-8.249121e-08,3.852051e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(4,0): (-3.504270e-08,-5.497923e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(4,2): (4.429632e-08,5.633712e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(5,0): (8.249121e-08,-6.534875e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(5,1): (-4.429632e-08,5.470415e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(6,1): (-2.203317e-08,8.053234e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(6,2): (7.893061e-08,-2.940674e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(7,0): (2.203317e-08,4.113948e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(7,2): (4.160740e-08,-4.276708e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(8,0): (-7.893061e-08,-5.786200e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(8,1): (-4.160740e-08,1.470660e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(9,1): (1.103191e-07,3.256112e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(9,2): (-8.259405e-08,-4.655926e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(10,0): (-1.103191e-07,-1.407356e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(10,2): (-1.045595e-08,-1.187602e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(11,0): (8.259406e-08,-1.151349e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(11,1): (1.045595e-08,-1.940306e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(12,1): (-8.941353e-08,7.743979e-20)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(12,2): (-1.132617e-07,6.233737e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(13,0): (8.941354e-08,1.077365e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(13,2): (-1.243851e-07,-2.964520e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(14,0): (1.132617e-07,2.092104e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(14,1): (1.243851e-07,-5.817236e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(15,1): (1.013028e-07,-3.323165e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(16,0): (-1.013028e-07,-2.414239e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(16,2): (7.185674e-08,-1.240651e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(17,1): (-7.185674e-08,1.821549e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(18,1): (-1.327721e-08,3.749256e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(18,2): (3.310873e-08,4.517315e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(19,0): (1.327721e-08,8.819759e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(19,2): (1.356772e-08,2.788182e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(20,0): (-3.310874e-08,2.930141e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(20,1): (-1.356772e-08,8.342985e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(21,1): (-9.826792e-08,8.618531e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(21,2): (-1.254156e-08,-3.178897e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(22,0): (9.826792e-08,2.106022e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(22,2): (7.067182e-08,-3.485643e-20)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(23,0): (1.254156e-08,-8.184322e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(23,1): (-7.067182e-08,4.315312e-20)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(24,1): (9.756954e-08,-9.328183e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(24,2): (2.258292e-07,-1.051014e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(25,0): (-9.756954e-08,-8.095197e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(25,2): (-2.991745e-07,-3.071475e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(26,0): (-2.258292e-07,-5.733115e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(26,1): (2.991745e-07,4.583037e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+done!
+
+ WARNING: Imaginary frequency detected at the following branches:
+   0.000000e+00   0.000000e+00   0.000000e+00   1 : -0.067800 (cm^-1)
+   0.000000e+00   0.000000e+00   0.000000e+00   2 : -0.023769 (cm^-1)
+    2 imaginary branches out of 103680 total branches.
+
+ Phonon-phonon scattering rate and thermal conductivity involving these
+ imaginary branches will be treated as zero in the following calculations.
+ If imaginary branches are acoustic phonons at Gamma point (0, 0, 0), 
+ you can safely ignore this message.
+
+(0,1): (-1.233041e-07,7.088736e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(0,2): (-7.015223e-08,3.630720e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(1,0): (1.233041e-07,2.312223e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(1,2): (2.144956e-07,9.362946e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(2,0): (7.015223e-08,5.635772e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(2,1): (-2.144956e-07,1.192438e-18)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(3,1): (3.504271e-08,7.795255e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(3,2): (-8.249121e-08,3.852051e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(4,0): (-3.504270e-08,-5.497923e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(4,2): (4.429632e-08,5.633712e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(5,0): (8.249121e-08,-6.534875e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(5,1): (-4.429632e-08,5.470415e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(6,1): (-2.203317e-08,8.053234e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(6,2): (7.893061e-08,-2.940674e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(7,0): (2.203317e-08,4.113948e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(7,2): (4.160740e-08,-4.276708e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(8,0): (-7.893061e-08,-5.786200e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(8,1): (-4.160740e-08,1.470660e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(9,1): (1.103191e-07,3.256112e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(9,2): (-8.259405e-08,-4.655926e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(10,0): (-1.103191e-07,-1.407356e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(10,2): (-1.045595e-08,-1.187602e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(11,0): (8.259406e-08,-1.151349e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(11,1): (1.045595e-08,-1.940306e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(12,1): (-8.941353e-08,7.743979e-20)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(12,2): (-1.132617e-07,6.233737e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(13,0): (8.941354e-08,1.077365e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(13,2): (-1.243851e-07,-2.964520e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(14,0): (1.132617e-07,2.092104e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(14,1): (1.243851e-07,-5.817236e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(15,1): (1.013028e-07,-3.323165e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(16,0): (-1.013028e-07,-2.414239e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(16,2): (7.185674e-08,-1.240651e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(17,1): (-7.185674e-08,1.821549e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(18,1): (-1.327721e-08,3.749256e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(18,2): (3.310873e-08,4.517315e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(19,0): (1.327721e-08,8.819759e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(19,2): (1.356772e-08,2.788182e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(20,0): (-3.310874e-08,2.930141e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(20,1): (-1.356772e-08,8.342985e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(21,1): (-9.826792e-08,8.618531e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(21,2): (-1.254156e-08,-3.178897e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(22,0): (9.826792e-08,2.106022e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(22,2): (7.067182e-08,-3.485643e-20)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(23,0): (1.254156e-08,-8.184322e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(23,1): (-7.067182e-08,4.315312e-20)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(24,1): (9.756954e-08,-9.328183e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(24,2): (2.258292e-07,-1.051014e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(25,0): (-9.756954e-08,-8.095197e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(25,2): (-2.991745e-07,-3.071475e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(26,0): (-2.258292e-07,-5.733115e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(26,1): (2.991745e-07,4.583037e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(0,1): (-1.233041e-07,7.088736e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(0,2): (-7.015223e-08,3.630720e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(1,0): (1.233041e-07,2.312223e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(1,2): (2.144956e-07,9.362946e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(2,0): (7.015223e-08,5.635772e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(2,1): (-2.144956e-07,1.192438e-18)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(3,1): (3.504271e-08,7.795255e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(3,2): (-8.249121e-08,3.852051e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(4,0): (-3.504270e-08,-5.497923e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(4,2): (4.429632e-08,5.633712e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(5,0): (8.249121e-08,-6.534875e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(5,1): (-4.429632e-08,5.470415e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(6,1): (-2.203317e-08,8.053234e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(6,2): (7.893061e-08,-2.940674e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(7,0): (2.203317e-08,4.113948e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(7,2): (4.160740e-08,-4.276708e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(8,0): (-7.893061e-08,-5.786200e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(8,1): (-4.160740e-08,1.470660e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(9,1): (1.103191e-07,3.256112e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(9,2): (-8.259405e-08,-4.655926e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(10,0): (-1.103191e-07,-1.407356e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(10,2): (-1.045595e-08,-1.187602e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(11,0): (8.259406e-08,-1.151349e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(11,1): (1.045595e-08,-1.940306e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(12,1): (-8.941353e-08,7.743979e-20)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(12,2): (-1.132617e-07,6.233737e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(13,0): (8.941354e-08,1.077365e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(13,2): (-1.243851e-07,-2.964520e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(14,0): (1.132617e-07,2.092104e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(14,1): (1.243851e-07,-5.817236e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(15,1): (1.013028e-07,-3.323165e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(16,0): (-1.013028e-07,-2.414239e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(16,2): (7.185674e-08,-1.240651e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(17,1): (-7.185674e-08,1.821549e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(18,1): (-1.327721e-08,3.749256e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(18,2): (3.310873e-08,4.517315e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(19,0): (1.327721e-08,8.819759e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(19,2): (1.356772e-08,2.788182e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(20,0): (-3.310874e-08,2.930141e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(20,1): (-1.356772e-08,8.342985e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(21,1): (-9.826792e-08,8.618531e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(21,2): (-1.254156e-08,-3.178897e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(22,0): (9.826792e-08,2.106022e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(22,2): (7.067182e-08,-3.485643e-20)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(23,0): (1.254156e-08,-8.184322e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(23,1): (-7.067182e-08,4.315312e-20)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(24,1): (9.756954e-08,-9.328183e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(24,2): (2.258292e-07,-1.051014e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(25,0): (-9.756954e-08,-8.095197e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(25,2): (-2.991745e-07,-3.071475e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(26,0): (-2.258292e-07,-5.733115e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+(26,1): (2.991745e-07,4.583037e-19)
+
+ WARNING in ewald->eval_k_ewald
+   Acoustic sum rule is broken.
+ Calculating group velocity matrix of phonons on uniform grid ... 
+ WARNING in add_nonanalytic_velocity_operator
+   Velocity at Gamma with NONANALYTIC != 0 is convention dependent; the nonanalytic
+   contribution is set to zero there.
+done!
+
+ Start computing 3-phonon (bubble) self-energies ... 
+ Total Number of phonon modes to be calculated : 10449
+ The tetrahedron weights are computed for up to 9 modes of a k point at once.
+ They are distributed to     12 MPI processes
+
+
+ Three-phonon matrix elements: factorized evaluation
+  Cartesian indices per cell (n)       : 27
+  Cubic force constant terms            : 231275
+  Unique (Rb - Rc) / Rc lattice vectors : 23 / 23
+  (a b c, Rb - Rc) terms (per K)        : 97897
+  (b c, Rb - Rc) terms (per triplet)    : 3645
+  Non-empty (b c) rows                  : 729 of 729
+ 3-phonon [████                                    ] 10% - ETA: 000:05:53
+ 3-phonon [████████                                ] 20% - ETA: 000:04:26
+ 3-phonon [████████████                            ] 30% - ETA: 000:03:28
+ 3-phonon [████████████████                        ] 40% - ETA: 000:02:50
+ 3-phonon [████████████████████                    ] 50% - ETA: 000:02:13
+ 3-phonon [████████████████████████                ] 60% - ETA: 000:01:41
+ 3-phonon [████████████████████████████            ] 70% - ETA: 000:01:15
+ 3-phonon [████████████████████████████████        ] 80% - ETA: 000:00:49
+ 3-phonon [████████████████████████████████████    ] 90% - ETA: 000:00:24
+ 3-phonon [████████████████████████████████████████] 100% - ETA: 000:00:00
+
+ done. 
+
+
+ -----------------------------------------------------------------
+
+ The following files are created: 
+  SiO2_quartz_lf_ms.kl          : Lattice thermal conductivity
+  SiO2_quartz_lf_ms.kl_coherent : Coherent (interband) part of kappa
+  SiO2_quartz_lf_ms.kappa.h5    : Self-energies and thermal conductivity (restart file)
+
+ Job finished at Wed Dec  2 15:36:05 2026
+

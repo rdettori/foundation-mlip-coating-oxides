@@ -1,0 +1,30 @@
+&general
+  PREFIX = SiO2_quartz_lf_mace
+  MODE = kappa
+  FCSFILE = ../../../../SiO2_quartz_lf_mace/fit/scan_ols_c5_r0-300/SiO2_quartz_lf_mace.xml
+  FC2FILE = ../../../../../MLIP_1to1/mace/phonons/sc443/SiO2_quartz.xml
+  NONANALYTIC = 3
+  BORNINFO = BORNINFO
+  BORNSYM = 1
+  PREC_EWALD = 1e-20
+  TMIN = 300; TMAX = 300; DT = 50
+  KD = Si O
+  MASS = 28.0850 15.9990
+/
+
+&cell
+  1.8897261249936
+    2.4586046527534 -4.2584281742941 0.0000000000000
+    2.4586046527534 4.2584281742941 0.0000000000000
+    0.0000000000000 0.0000000000000 5.4347866698417
+/
+
+&kpoint
+  2
+  16 16 15
+/
+
+&kappa
+  KAPPA_COHERENT = 2
+  ISOTOPE = 0
+/

@@ -1,0 +1,130 @@
+[
+ {
+  "cutoff": 4.0,
+  "method": "ols",
+  "n_random": 30,
+  "rand": null,
+  "fc2_fixed": "data/Anharmonic/GeO2_P42mnm_lf_7net/fit/joint_ols/GeO2_P42mnm_lf_7net.xml",
+  "n_free_fc3": 406,
+  "n_nonzero_fc3": 406,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   25.306,
+   25.306,
+   43.684
+  ]
+ },
+ {
+  "cutoff": 4.0,
+  "method": "enet",
+  "n_random": 30,
+  "rand": null,
+  "fc2_fixed": "data/Anharmonic/GeO2_P42mnm_lf_7net/fit/joint_ols/GeO2_P42mnm_lf_7net.xml",
+  "n_free_fc3": 406,
+  "n_nonzero_fc3": 386,
+  "alpha": 1.36757e-07,
+  "cv_valid_err": 0.0102365,
+  "kappa300_diag": [
+   25.455,
+   25.455,
+   43.846
+  ]
+ },
+ {
+  "cutoff": 4.5,
+  "method": "ols",
+  "n_random": 30,
+  "rand": null,
+  "fc2_fixed": "data/Anharmonic/GeO2_P42mnm_lf_7net/fit/joint_ols/GeO2_P42mnm_lf_7net.xml",
+  "n_free_fc3": 1383,
+  "n_nonzero_fc3": 1383,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   25.37,
+   25.37,
+   42.641
+  ]
+ },
+ {
+  "cutoff": 4.5,
+  "method": "enet",
+  "n_random": 30,
+  "rand": null,
+  "fc2_fixed": "data/Anharmonic/GeO2_P42mnm_lf_7net/fit/joint_ols/GeO2_P42mnm_lf_7net.xml",
+  "n_free_fc3": 1383,
+  "n_nonzero_fc3": 1104,
+  "alpha": 2.72867e-07,
+  "cv_valid_err": 0.00904282,
+  "kappa300_diag": [
+   26.032,
+   26.032,
+   43.477
+  ]
+ },
+ {
+  "cutoff": 5.0,
+  "method": "ols",
+  "n_random": 30,
+  "rand": null,
+  "fc2_fixed": "data/Anharmonic/GeO2_P42mnm_lf_7net/fit/joint_ols/GeO2_P42mnm_lf_7net.xml",
+  "n_free_fc3": 2533,
+  "n_nonzero_fc3": 2533,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   25.412,
+   25.412,
+   42.441
+  ]
+ },
+ {
+  "cutoff": 5.0,
+  "method": "enet",
+  "n_random": 30,
+  "rand": null,
+  "fc2_fixed": "data/Anharmonic/GeO2_P42mnm_lf_7net/fit/joint_ols/GeO2_P42mnm_lf_7net.xml",
+  "n_free_fc3": 2533,
+  "n_nonzero_fc3": 1745,
+  "alpha": 2.72867e-07,
+  "cv_valid_err": 0.00873959,
+  "kappa300_diag": [
+   25.99,
+   25.99,
+   43.249
+  ]
+ },
+ {
+  "cutoff": 5.5,
+  "method": "ols",
+  "n_random": 30,
+  "rand": null,
+  "fc2_fixed": "data/Anharmonic/GeO2_P42mnm_lf_7net/fit/joint_ols/GeO2_P42mnm_lf_7net.xml",
+  "n_free_fc3": 4131,
+  "n_nonzero_fc3": 4131,
+  "alpha": null,
+  "cv_valid_err": null,
+  "kappa300_diag": [
+   24.361,
+   24.361,
+   41.267
+  ]
+ },
+ {
+  "cutoff": 5.5,
+  "method": "enet",
+  "n_random": 30,
+  "rand": null,
+  "fc2_fixed": "data/Anharmonic/GeO2_P42mnm_lf_7net/fit/joint_ols/GeO2_P42mnm_lf_7net.xml",
+  "n_free_fc3": 4131,
+  "n_nonzero_fc3": 2680,
+  "alpha": 2.72867e-07,
+  "cv_valid_err": 0.00836304,
+  "kappa300_diag": [
+   25.194,
+   25.194,
+   42.286
+  ]
+ }
+]

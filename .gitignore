@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# decompressed force constants (scripts/unpack.py)
+data/**/*.xml
