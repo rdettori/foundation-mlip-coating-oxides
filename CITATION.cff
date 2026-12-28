@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite this dataset and the associated article."
+title: "Foundation machine-learned potentials for gravitational-wave detector coatings: data and scripts"
+type: dataset
+authors:
+  - family-names: Dettori
+    given-names: Riccardo
+    affiliation: University of Cagliari
+    orcid: "https://orcid.org/0000-0002-4678-1098"
+version: v1.0
+doi: 10.5281/zenodo.25719915
+date-released: 2026-12-28
+license: CC-BY-4.0
+repository-code: "https://github.com/rdettori/foundation-mlip-coating-oxides"
+keywords:
+  - machine-learned interatomic potentials
+  - lattice thermal conductivity
+  - thermal expansion
+  - gravitational-wave detector coatings

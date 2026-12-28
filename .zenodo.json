@@ -1,0 +1,11 @@
+{
+  "title": "Foundation machine-learned potentials for gravitational-wave detector coatings: data and scripts",
+  "upload_type": "dataset",
+  "description": "Structures, displacement-force data sets, fitted force constants, input files and results (lattice thermal conductivity with the Wigner transport equation, phonon linewidths, quasi-harmonic thermal expansion, elastic constants, force comparisons) of DFT references (PBEsol, PBE, PBE+D3) and of four foundation machine-learned potentials (MatterSim v1.0.0-5M, MACE-MPA-0, SevenNet-MF-ompa, Orb-v3-conservative-inf-mpa) for alpha-quartz SiO2, rutile GeO2, anatase TiO2 and monoclinic Ta2O5, with the scripts that regenerate every figure and table of the associated article.",
+  "creators": [
+    {"name": "Dettori, Riccardo", "affiliation": "University of Cagliari", "orcid": "0000-0002-4678-1098"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["machine-learned interatomic potentials", "lattice thermal conductivity", "thermal expansion",
+               "oxides", "optical coatings", "gravitational-wave detectors", "ALAMODE", "VASP"]
+}

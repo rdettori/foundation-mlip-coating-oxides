@@ -1,5 +1,7 @@
 # Foundation machine-learned potentials for gravitational-wave detector coatings: data and scripts
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25719915.svg)](https://doi.org/10.5281/zenodo.25719915)
+
 This repository contains the data and scripts needed to reproduce the results of
 
 > R. Dettori, *Foundation machine-learned potentials for gravitational-wave detector coatings: an extensive
@@ -109,4 +111,5 @@ Attribution 4.0 International (`LICENSE-DATA`).
 
 ## Citation
 
-If you use these data, please cite the article above.
+If you use these data, please cite the article above and the archived version of this repository:
+R. Dettori, *Foundation machine-learned potentials for gravitational-wave detector coatings: data and scripts*, version v1.0, Zenodo (2026), https://doi.org/10.5281/zenodo.25719915. The concept DOI https://doi.org/10.5281/zenodo.25719914 always resolves to the latest version.
